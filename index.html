@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Espaço Rafaela Azevedo</title>
+  <meta name="description" content="Espaço Rafaela Azevedo — cuidado, beleza e bem-estar. Agende seu horário pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       EDITE AQUI: troque os dados de contato no site inteiro
+       - WhatsApp: procure por "5500000000000" e troque pelo seu número
+         (formato: 55 + DDD + número, só dígitos. Ex.: 5511987654321)
+       - Endereço: procure por "Seu endereço aqui"
+       ========================================================= -->
+
+  <header class="topo">
+    <div class="container topo__inner">
+      <a href="#inicio" class="logo">
+        <span class="logo__mono">RA</span>
+        <span class="logo__nome">Espaço Rafaela Azevedo</span>
+      </a>
+      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+      <nav id="menu" class="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria" class="link-galeria" hidden>Galeria</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#contato">Contato</a>
+        <a class="btn btn--pequeno" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- INÍCIO -->
+    <section id="inicio" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__texto">
+          <p class="selo">Beleza · Cuidado · Bem-estar</p>
+          <h1>Um espaço pensado<br><em>para você se cuidar.</em></h1>
+          <p class="hero__sub">Atendimento personalizado, com carinho e atenção a cada detalhe, para você sair se sentindo ainda mais bonita e confiante.</p>
+          <div class="hero__acoes">
+            <a class="btn" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+            <a class="btn btn--linha" href="https://www.instagram.com/_espacorafaelaazevedo/" target="_blank" rel="noopener">Ver o Instagram</a>
+          </div>
+        </div>
+        <div class="hero__arte" aria-hidden="true">
+          <!-- Para usar uma foto sua: coloque a imagem na pasta do site (ex.: foto.jpg)
+               e troque o bloco abaixo por: <img src="foto.jpg" alt="Rafaela Azevedo"> -->
+          <div class="arco">
+            <span class="arco__mono">RA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao">
+      <div class="container sobre">
+        <p class="sobretitulo">Sobre</p>
+        <h2>Olá, eu sou a Rafaela.</h2>
+        <p class="sobre__texto">
+          O Espaço Rafaela Azevedo nasceu do desejo de oferecer um atendimento acolhedor,
+          em que cada cliente é recebida com calma, escuta e cuidado. Aqui, cada
+          procedimento é feito com produtos de qualidade, higiene rigorosa e muito capricho.
+          <!-- EDITE AQUI: conte sua história, sua formação e o que torna seu trabalho especial. -->
+        </p>
+        <ul class="valores">
+          <li><strong>Atendimento exclusivo</strong><span>Horário marcado, sem pressa e sem filas.</span></li>
+          <li><strong>Higiene e segurança</strong><span>Materiais esterilizados e ambiente sempre limpo.</span></li>
+          <li><strong>Resultado natural</strong><span>Valorizando a sua beleza, do seu jeito.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="secao secao--tom">
+      <div class="container">
+        <p class="sobretitulo">Serviços</p>
+        <h2>O que fazemos por você</h2>
+        <!-- EDITE AQUI: troque nomes e descrições pelos seus serviços reais.
+             Para adicionar um serviço, copie um bloco <article class="card">...</article>. -->
+        <div class="cards">
+          <article class="card">
+            <span class="card__num">01</span>
+            <h3>Serviço 1</h3>
+            <p>Descreva aqui o serviço, o que ele inclui e para quem é indicado.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">02</span>
+            <h3>Serviço 2</h3>
+            <p>Descreva aqui o serviço, o que ele inclui e para quem é indicado.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">03</span>
+            <h3>Serviço 3</h3>
+            <p>Descreva aqui o serviço, o que ele inclui e para quem é indicado.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">04</span>
+            <h3>Serviço 4</h3>
+            <p>Descreva aqui o serviço, o que ele inclui e para quem é indicado.</p>
+          </article>
+        </div>
+        <p class="nota">Valores e disponibilidade sob consulta pelo WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <!-- Coloque suas fotos na pasta "fotos" com os nomes 1.jpg, 2.jpg ... 6.jpg.
+         Fotos que não existirem somem sozinhas; sem nenhuma foto, a seção fica escondida. -->
+    <section id="galeria" class="secao galeria" hidden>
+      <div class="container">
+        <p class="sobretitulo">Galeria</p>
+        <h2>Nosso trabalho</h2>
+        <div class="galeria__grade">
+          <figure><img src="fotos/1.jpg" alt="Trabalho do Espaço Rafaela Azevedo" loading="lazy"></figure>
+          <figure><img src="fotos/2.jpg" alt="Trabalho do Espaço Rafaela Azevedo" loading="lazy"></figure>
+          <figure><img src="fotos/3.jpg" alt="Trabalho do Espaço Rafaela Azevedo" loading="lazy"></figure>
+          <figure><img src="fotos/4.jpg" alt="Trabalho do Espaço Rafaela Azevedo" loading="lazy"></figure>
+          <figure><img src="fotos/5.jpg" alt="Trabalho do Espaço Rafaela Azevedo" loading="lazy"></figure>
+          <figure><img src="fotos/6.jpg" alt="Trabalho do Espaço Rafaela Azevedo" loading="lazy"></figure>
+        </div>
+        <p class="nota"><a href="https://www.instagram.com/_espacorafaelaazevedo/" target="_blank" rel="noopener">Veja mais no Instagram →</a></p>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section id="como-funciona" class="secao">
+      <div class="container">
+        <p class="sobretitulo">Como funciona</p>
+        <h2>Agendar é simples</h2>
+        <ol class="passos">
+          <li><span>1</span><h3>Chame no WhatsApp</h3><p>Conte qual serviço você deseja e tire suas dúvidas.</p></li>
+          <li><span>2</span><h3>Escolha o horário</h3><p>Combinamos juntas o melhor dia e horário para você.</p></li>
+          <li><span>3</span><h3>Venha se cuidar</h3><p>É só chegar e aproveitar o seu momento.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="secao contato">
+      <div class="container contato__inner">
+        <div>
+          <p class="sobretitulo sobretitulo--claro">Contato</p>
+          <h2>Vamos marcar o seu horário?</h2>
+          <p class="contato__sub">Atendimento com hora marcada. Fale comigo pelo WhatsApp ou pelo Instagram.</p>
+          <a class="btn btn--claro" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+        </div>
+        <ul class="contato__lista">
+          <li>
+            <small>Instagram</small>
+            <a href="https://www.instagram.com/_espacorafaelaazevedo/" target="_blank" rel="noopener">@_espacorafaelaazevedo</a>
+          </li>
+          <li>
+            <small>WhatsApp</small>
+            <a href="https://wa.me/5500000000000" target="_blank" rel="noopener">(00) 00000-0000</a>
+          </li>
+          <li>
+            <small>Endereço</small>
+            <span>Seu endereço aqui — Cidade/UF</span>
+          </li>
+          <li>
+            <small>Horário</small>
+            <span>Segunda a sábado, com hora marcada</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__inner">
+      <span>© <span id="ano">2026</span> Espaço Rafaela Azevedo</span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <a class="whats-flutuante" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>
+  </a>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+    const sec = document.getElementById('galeria');
+    sec.querySelectorAll('img').forEach(img => {
+      const ok = () => { sec.hidden = false; document.querySelector('.link-galeria').hidden = false; };
+      const erro = () => img.closest('figure').remove();
+      if (img.complete) { img.naturalWidth ? ok() : erro(); }
+      else { img.addEventListener('load', ok); img.addEventListener('error', erro); }
+    });
+    const btn = document.querySelector('.menu-btn');
+    const menu = document.getElementById('menu');
+    btn.addEventListener('click', () => {
+      const aberto = menu.classList.toggle('aberto');
+      btn.setAttribute('aria-expanded', aberto);
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menu.classList.remove('aberto');
+      btn.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
+</html>
